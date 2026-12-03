@@ -1,0 +1,601 @@
+age,land_size,income,crop,district,education,tech_score,skill_score,training_history,outcome_success_label,outcome_prob,future_income_label,adoption_prob,dropout_risk_label
+60,9.1,126600.0,Sugarcane,Varanasi,Graduate,94.4,30.1,4,1,0.994,165000.0,0.992,LOW
+50,1.8,266600.0,Sugarcane,Pune,Higher Secondary,89.5,40.6,0,1,0.616,306600.0,0.994,LOW
+36,1.8,392100.0,Sugarcane,Varanasi,Secondary,60.5,76.6,2,1,0.856,519400.0,0.994,LOW
+64,12.3,532800.0,Vegetables,Kolar,Higher Secondary,83.2,27.3,3,1,0.995,709000.0,0.977,LOW
+29,5.2,268500.0,Vegetables,Nashik,Higher Secondary,59.1,62.9,3,1,0.961,352200.0,0.984,LOW
+42,5.1,440500.0,Sugarcane,Varanasi,Secondary,66.8,89.7,4,1,0.991,606400.0,0.999,LOW
+60,10.3,586100.0,Vegetables,Pune,Secondary,26.7,80.6,2,1,0.974,741100.0,0.931,MEDIUM
+40,11.9,434900.0,Cotton,Rajkot,Graduate,76.6,58.9,2,1,0.997,549600.0,0.995,LOW
+44,12.3,220500.0,Sugarcane,Nashik,Graduate,29.6,29.1,0,1,0.877,281600.0,0.356,HIGH
+32,9.6,103700.0,Cotton,Ludhiana,Primary,82.0,79.0,2,1,0.997,145500.0,0.999,LOW
+32,5.2,577300.0,Cotton,Kolar,Primary,78.7,63.9,1,1,0.952,753600.0,0.997,LOW
+45,1.8,101900.0,Sugarcane,Ludhiana,Higher Secondary,73.2,32.5,0,0,0.404,124500.0,0.963,LOW
+57,9.9,579800.0,Wheat,Pune,Secondary,22.7,31.1,1,1,0.751,766900.0,0.262,HIGH
+61,7.3,386200.0,Sugarcane,Pune,Primary,42.7,84.1,4,1,0.985,524700.0,0.985,LOW
+45,5.8,615900.0,Sugarcane,Ludhiana,Higher Secondary,39.7,68.5,3,1,0.933,827400.0,0.947,LOW
+24,11.4,537300.0,Vegetables,Nashik,Secondary,47.0,78.9,4,1,0.998,732600.0,0.985,LOW
+43,2.1,648800.0,Sugarcane,Ludhiana,Graduate,26.6,82.1,3,1,0.756,825700.0,0.936,LOW
+23,6.6,286400.0,Wheat,Varanasi,Higher Secondary,90.3,62.2,4,1,0.996,381000.0,0.999,LOW
+45,0.9,519600.0,Vegetables,Ludhiana,Graduate,61.5,58.6,2,1,0.667,634500.0,0.983,LOW
+65,6.3,315100.0,Grapes,Kolar,Primary,42.9,53.0,1,1,0.753,381300.0,0.892,MEDIUM
+51,1.5,358700.0,Grapes,Kolar,Primary,49.8,45.6,3,1,0.604,394900.0,0.899,LOW
+59,2.2,441400.0,Cotton,Rajkot,Secondary,53.5,53.2,0,0,0.377,524000.0,0.953,MEDIUM
+23,2.2,579300.0,Cotton,Kolar,Higher Secondary,65.0,75.3,1,1,0.855,757100.0,0.996,LOW
+42,8.4,641100.0,Wheat,Ludhiana,Graduate,58.7,64.1,0,1,0.944,853100.0,0.985,MEDIUM
+54,9.5,520200.0,Rice,Kolar,Secondary,89.0,83.0,1,1,0.996,711900.0,1.0,LOW
+33,7.6,323900.0,Grapes,Nashik,Primary,57.3,53.8,1,1,0.938,416800.0,0.966,LOW
+43,12.1,326000.0,Cotton,Kolar,Primary,94.4,64.5,4,1,1.0,423700.0,0.999,LOW
+65,5.2,503000.0,Grapes,Varanasi,Higher Secondary,83.9,66.0,3,1,0.977,668000.0,0.998,LOW
+46,4.1,223700.0,Wheat,Nashik,Graduate,35.6,63.5,3,1,0.832,304100.0,0.9,LOW
+48,11.0,151900.0,Wheat,Rajkot,Higher Secondary,89.8,70.7,1,1,0.997,196000.0,0.999,LOW
+63,3.4,288600.0,Rice,Varanasi,Graduate,28.7,40.4,2,0,0.372,288600.0,0.521,MEDIUM
+49,12.1,250900.0,Rice,Ludhiana,Graduate,81.3,58.3,2,1,0.997,331900.0,0.997,LOW
+37,0.9,255900.0,Vegetables,Ludhiana,Higher Secondary,48.5,31.8,0,0,0.162,285000.0,0.762,MEDIUM
+36,12.1,220800.0,Wheat,Ludhiana,Secondary,85.8,50.0,0,1,0.993,278400.0,0.996,LOW
+65,1.3,113600.0,Cotton,Varanasi,Higher Secondary,85.1,56.7,4,1,0.919,143400.0,0.997,LOW
+24,11.2,100000.0,Grapes,Varanasi,Higher Secondary,80.4,67.4,1,1,0.997,136200.0,0.998,LOW
+58,7.0,643100.0,Sugarcane,Varanasi,Primary,79.3,86.8,0,1,0.974,945100.0,0.999,LOW
+28,12.4,329600.0,Rice,Nashik,Primary,42.9,64.0,0,1,0.982,420500.0,0.945,MEDIUM
+42,1.7,305200.0,Sugarcane,Pune,Higher Secondary,26.1,73.3,1,0,0.416,328300.0,0.887,MEDIUM
+30,7.3,470600.0,Cotton,Nashik,Higher Secondary,50.2,57.9,4,1,0.982,640300.0,0.954,LOW
+60,12.1,212200.0,Rice,Ludhiana,Primary,33.0,66.2,0,1,0.956,296000.0,0.897,HIGH
+39,6.9,622000.0,Sugarcane,Pune,Graduate,72.1,29.6,4,1,0.973,814500.0,0.952,LOW
+25,8.2,530400.0,Cotton,Kolar,Higher Secondary,46.0,41.5,3,1,0.961,665800.0,0.832,LOW
+46,8.9,140100.0,Grapes,Ludhiana,Secondary,93.2,48.5,4,1,0.997,192000.0,0.998,LOW
+35,6.1,323800.0,Cotton,Rajkot,Secondary,68.1,55.7,2,1,0.956,442100.0,0.988,LOW
+30,8.1,582300.0,Vegetables,Nashik,Secondary,81.7,28.0,2,1,0.972,832100.0,0.975,LOW
+47,7.6,619000.0,Rice,Varanasi,Higher Secondary,29.9,34.1,4,1,0.902,834800.0,0.442,LOW
+23,11.3,351700.0,Wheat,Nashik,Graduate,84.7,43.0,2,1,0.996,488900.0,0.993,LOW
+41,1.3,433500.0,Grapes,Varanasi,Graduate,89.2,88.1,3,1,0.972,575300.0,1.0,LOW
+49,4.1,183500.0,Sugarcane,Pune,Primary,56.5,46.5,1,1,0.688,250100.0,0.943,MEDIUM
+28,11.9,645100.0,Rice,Rajkot,Higher Secondary,65.5,56.3,2,1,0.996,857100.0,0.985,LOW
+65,11.2,219700.0,Wheat,Pune,Graduate,77.4,37.7,2,1,0.988,289000.0,0.981,LOW
+29,6.1,617900.0,Cotton,Rajkot,Higher Secondary,33.1,64.7,4,1,0.957,880700.0,0.888,LOW
+56,8.1,453800.0,Wheat,Nashik,Primary,57.7,43.2,3,1,0.962,573100.0,0.936,LOW
+35,4.0,430300.0,Rice,Varanasi,Primary,49.9,38.5,1,1,0.603,481400.0,0.849,LOW
+38,3.0,377100.0,Rice,Pune,Primary,31.0,58.6,4,1,0.805,485700.0,0.816,LOW
+57,6.2,219200.0,Vegetables,Rajkot,Secondary,47.6,25.4,4,1,0.872,286100.0,0.659,LOW
+61,4.9,188900.0,Vegetables,Ludhiana,Higher Secondary,25.1,25.5,3,0,0.485,218800.0,0.23,MEDIUM
+25,7.6,213500.0,Wheat,Ludhiana,Primary,21.9,39.2,1,1,0.714,277400.0,0.363,MEDIUM
+23,1.7,194400.0,Cotton,Pune,Higher Secondary,30.1,27.4,3,0,0.377,211200.0,0.34,LOW
+27,12.2,526600.0,Wheat,Varanasi,Secondary,92.2,32.0,1,1,0.995,711700.0,0.992,LOW
+63,12.3,286100.0,Rice,Pune,Secondary,61.2,47.0,3,1,0.994,380500.0,0.962,LOW
+25,9.0,122400.0,Rice,Nashik,Primary,92.4,77.2,4,1,0.999,159800.0,1.0,LOW
+50,7.1,632700.0,Sugarcane,Rajkot,Primary,52.4,62.2,4,1,0.979,847600.0,0.971,LOW
+39,4.4,584900.0,Vegetables,Nashik,Graduate,43.4,58.3,0,1,0.611,734900.0,0.924,MEDIUM
+47,10.3,609500.0,Sugarcane,Ludhiana,Higher Secondary,58.0,44.1,2,1,0.978,882700.0,0.941,LOW
+65,8.8,647100.0,Grapes,Rajkot,Primary,53.0,85.6,3,1,0.991,890200.0,0.994,LOW
+55,2.7,187400.0,Rice,Pune,Graduate,27.9,50.8,0,0,0.206,187400.0,0.671,HIGH
+31,11.5,311900.0,Sugarcane,Nashik,Higher Secondary,68.1,30.7,2,1,0.988,419200.0,0.938,LOW
+57,10.4,514600.0,Wheat,Kolar,Primary,36.2,65.1,3,1,0.983,692900.0,0.913,LOW
+35,11.9,479800.0,Vegetables,Varanasi,Graduate,66.5,32.4,1,1,0.983,667300.0,0.937,LOW
+52,9.3,176200.0,Vegetables,Varanasi,Graduate,68.8,47.4,2,1,0.979,238200.0,0.98,LOW
+36,8.0,546900.0,Cotton,Kolar,Higher Secondary,31.4,58.0,4,1,0.969,766700.0,0.815,LOW
+29,5.7,215700.0,Wheat,Ludhiana,Graduate,24.6,81.8,0,1,0.767,277800.0,0.924,HIGH
+35,11.7,215300.0,Cotton,Rajkot,Higher Secondary,78.6,57.1,2,1,0.997,307200.0,0.995,LOW
+44,10.9,390700.0,Sugarcane,Varanasi,Higher Secondary,54.5,70.6,2,1,0.992,517800.0,0.986,LOW
+61,1.3,422000.0,Grapes,Kolar,Higher Secondary,24.4,89.5,4,1,0.771,538900.0,0.953,LOW
+42,1.1,414800.0,Wheat,Pune,Secondary,94.6,33.5,3,1,0.854,555900.0,0.994,LOW
+37,5.2,141200.0,Wheat,Kolar,Graduate,24.3,42.9,1,0,0.5,161900.0,0.471,MEDIUM
+66,10.3,581400.0,Wheat,Ludhiana,Higher Secondary,72.1,50.6,4,1,0.995,760900.0,0.988,LOW
+39,12.4,238700.0,Cotton,Ludhiana,Primary,93.8,52.4,1,1,0.997,314500.0,0.998,LOW
+45,2.6,162500.0,Sugarcane,Nashik,Secondary,37.9,51.7,3,1,0.666,194300.0,0.833,LOW
+47,7.8,587700.0,Wheat,Varanasi,Secondary,30.7,84.0,2,1,0.956,799700.0,0.959,MEDIUM
+46,5.3,625200.0,Wheat,Nashik,Graduate,29.1,71.4,1,1,0.749,731700.0,0.899,MEDIUM
+66,12.1,572800.0,Vegetables,Kolar,Higher Secondary,42.7,64.5,0,1,0.965,721700.0,0.946,HIGH
+62,10.7,543300.0,Grapes,Rajkot,Graduate,27.6,45.1,0,1,0.822,750300.0,0.576,HIGH
+50,10.6,456900.0,Vegetables,Rajkot,Secondary,71.9,78.5,4,1,0.999,600000.0,0.998,LOW
+36,6.3,398500.0,Vegetables,Ludhiana,Higher Secondary,24.7,87.1,3,1,0.953,535400.0,0.946,LOW
+66,5.7,138700.0,Grapes,Rajkot,Primary,58.2,78.4,4,1,0.979,175900.0,0.994,LOW
+22,4.0,318700.0,Sugarcane,Rajkot,Higher Secondary,94.8,25.1,4,1,0.969,428300.0,0.99,LOW
+46,1.5,298700.0,Vegetables,Rajkot,Secondary,81.0,66.4,4,1,0.951,387400.0,0.998,LOW
+28,10.9,235500.0,Sugarcane,Kolar,Primary,66.1,28.3,0,1,0.956,295900.0,0.916,LOW
+30,10.3,495100.0,Vegetables,Rajkot,Higher Secondary,43.0,41.7,0,1,0.913,686400.0,0.796,MEDIUM
+45,12.5,367700.0,Rice,Pune,Primary,66.8,28.9,4,1,0.996,517600.0,0.924,LOW
+22,12.5,135400.0,Grapes,Rajkot,Primary,59.5,64.2,0,1,0.992,181700.0,0.986,LOW
+65,7.3,213300.0,Vegetables,Rajkot,Secondary,52.0,69.6,3,1,0.97,296300.0,0.982,LOW
+29,9.8,472600.0,Rice,Nashik,Primary,29.8,32.4,4,1,0.965,677200.0,0.412,LOW
+45,11.9,132600.0,Cotton,Kolar,Graduate,86.5,49.9,0,1,0.992,183600.0,0.996,LOW
+32,10.7,566700.0,Rice,Ludhiana,Secondary,53.7,54.7,1,1,0.979,774600.0,0.958,LOW
+38,3.7,367300.0,Wheat,Nashik,Graduate,34.6,49.0,4,1,0.819,476200.0,0.76,LOW
+29,6.1,359100.0,Vegetables,Varanasi,Primary,47.6,32.9,4,1,0.928,487400.0,0.761,LOW
+56,2.3,421700.0,Rice,Kolar,Graduate,51.1,52.2,3,1,0.721,520500.0,0.939,LOW
+56,12.0,551800.0,Sugarcane,Pune,Higher Secondary,82.1,73.8,2,1,0.998,737000.0,0.999,LOW
+54,7.9,284800.0,Cotton,Kolar,Primary,75.0,29.6,2,1,0.947,385600.0,0.962,LOW
+26,3.5,469700.0,Vegetables,Varanasi,Higher Secondary,77.7,30.2,3,1,0.898,606200.0,0.97,LOW
+63,8.7,406800.0,Wheat,Varanasi,Graduate,20.8,48.1,3,1,0.886,525500.0,0.485,MEDIUM
+60,8.0,239500.0,Rice,Varanasi,Higher Secondary,51.2,86.2,3,1,0.987,322300.0,0.993,LOW
+62,5.0,582000.0,Cotton,Ludhiana,Primary,56.1,68.5,2,1,0.901,799100.0,0.986,LOW
+49,2.1,536600.0,Vegetables,Rajkot,Higher Secondary,21.4,69.1,3,1,0.594,617700.0,0.801,MEDIUM
+28,8.7,458700.0,Cotton,Kolar,Graduate,39.5,48.5,0,1,0.863,614600.0,0.821,MEDIUM
+30,6.9,566300.0,Wheat,Rajkot,Graduate,77.0,63.6,4,1,0.994,785700.0,0.997,LOW
+29,9.8,575700.0,Rice,Rajkot,Graduate,30.3,25.7,4,1,0.957,791100.0,0.318,LOW
+33,6.9,486700.0,Cotton,Pune,Primary,60.1,66.3,1,1,0.952,629300.0,0.988,LOW
+55,10.8,558700.0,Cotton,Varanasi,Graduate,36.1,84.4,1,1,0.98,703100.0,0.974,MEDIUM
+54,7.3,480600.0,Grapes,Ludhiana,Primary,20.9,64.8,4,1,0.938,651800.0,0.743,LOW
+44,7.4,470900.0,Cotton,Pune,Higher Secondary,38.1,81.8,0,1,0.899,623500.0,0.974,MEDIUM
+45,11.1,436400.0,Grapes,Nashik,Graduate,93.2,72.1,2,1,0.999,610800.0,0.999,LOW
+58,5.5,511500.0,Rice,Ludhiana,Higher Secondary,80.1,32.8,2,1,0.899,654500.0,0.979,LOW
+56,2.4,178800.0,Vegetables,Rajkot,Secondary,92.0,83.7,0,1,0.903,242100.0,1.0,LOW
+65,1.1,583300.0,Vegetables,Ludhiana,Higher Secondary,56.6,29.3,2,0,0.322,679700.0,0.842,LOW
+61,9.6,578200.0,Rice,Varanasi,Secondary,28.2,59.7,3,1,0.959,769400.0,0.791,MEDIUM
+43,8.1,106400.0,Rice,Nashik,Higher Secondary,61.1,34.2,4,1,0.977,145000.0,0.915,LOW
+48,9.0,552500.0,Sugarcane,Varanasi,Primary,54.1,25.8,4,1,0.969,750500.0,0.774,LOW
+56,3.3,162200.0,Rice,Nashik,Higher Secondary,83.3,52.4,0,1,0.759,198600.0,0.996,LOW
+22,2.4,277700.0,Cotton,Pune,Primary,27.4,44.2,2,0,0.443,328200.0,0.557,LOW
+56,1.0,506400.0,Vegetables,Rajkot,Primary,56.6,56.6,1,0,0.451,627500.0,0.97,MEDIUM
+58,4.9,180000.0,Wheat,Nashik,Graduate,31.3,62.5,1,1,0.629,219800.0,0.855,MEDIUM
+35,7.7,548100.0,Vegetables,Nashik,Primary,44.4,27.8,2,1,0.859,672800.0,0.635,LOW
+24,5.4,556000.0,Grapes,Nashik,Secondary,75.3,33.0,1,1,0.877,707600.0,0.97,LOW
+22,5.9,374200.0,Vegetables,Ludhiana,Graduate,55.7,61.3,0,1,0.87,454900.0,0.977,MEDIUM
+26,11.4,93600.0,Sugarcane,Pune,Graduate,48.2,47.3,0,1,0.963,131200.0,0.898,MEDIUM
+47,4.9,250700.0,Rice,Ludhiana,Higher Secondary,49.6,72.4,2,1,0.907,339800.0,0.981,LOW
+35,6.8,435500.0,Rice,Rajkot,Primary,54.5,67.4,1,1,0.939,567700.0,0.983,LOW
+60,10.0,639500.0,Vegetables,Nashik,Primary,78.9,80.0,0,1,0.99,815700.0,0.999,MEDIUM
+48,5.4,443800.0,Wheat,Pune,Secondary,86.9,70.0,0,1,0.946,572300.0,0.999,LOW
+30,8.1,235500.0,Wheat,Pune,Higher Secondary,91.7,52.9,3,1,0.995,310000.0,0.998,LOW
+36,10.9,445000.0,Sugarcane,Kolar,Higher Secondary,79.0,68.7,3,1,0.998,602900.0,0.998,LOW
+36,11.9,392400.0,Grapes,Rajkot,Graduate,43.7,42.9,0,1,0.951,524500.0,0.818,MEDIUM
+47,2.5,526700.0,Vegetables,Pune,Graduate,71.6,44.9,2,1,0.774,704700.0,0.981,LOW
+63,11.6,149900.0,Rice,Nashik,Graduate,52.8,76.3,4,1,0.997,197000.0,0.989,LOW
+34,6.6,516200.0,Vegetables,Nashik,Secondary,39.1,54.0,4,1,0.956,650000.0,0.865,LOW
+53,3.8,393100.0,Sugarcane,Pune,Secondary,83.1,76.9,0,1,0.904,494700.0,0.999,LOW
+60,6.2,629300.0,Cotton,Ludhiana,Graduate,22.9,78.5,0,1,0.678,777900.0,0.895,HIGH
+53,12.3,281400.0,Cotton,Rajkot,Higher Secondary,87.6,80.7,0,1,0.997,369400.0,1.0,LOW
+25,6.6,444300.0,Sugarcane,Nashik,Secondary,54.6,84.6,2,1,0.98,590300.0,0.994,LOW
+51,4.6,611900.0,Rice,Pune,Higher Secondary,67.8,53.0,3,1,0.934,797900.0,0.985,LOW
+58,8.2,147400.0,Sugarcane,Nashik,Higher Secondary,69.5,45.7,0,1,0.908,201500.0,0.979,MEDIUM
+44,3.6,614800.0,Rice,Pune,Primary,87.1,62.8,0,1,0.877,785400.0,0.998,LOW
+60,1.7,475200.0,Wheat,Rajkot,Graduate,67.8,49.1,1,1,0.552,558100.0,0.981,LOW
+66,2.3,128000.0,Sugarcane,Pune,Primary,66.0,64.1,2,1,0.788,167900.0,0.992,LOW
+36,2.3,258500.0,Rice,Kolar,Graduate,25.0,70.9,0,0,0.346,282500.0,0.859,HIGH
+64,2.6,486600.0,Sugarcane,Pune,Graduate,58.9,69.7,1,1,0.706,617100.0,0.99,MEDIUM
+50,2.4,127700.0,Sugarcane,Pune,Higher Secondary,31.3,49.3,4,1,0.665,159600.0,0.71,LOW
+57,8.3,416000.0,Rice,Rajkot,Graduate,75.3,35.8,0,1,0.903,550400.0,0.975,MEDIUM
+34,2.9,283700.0,Rice,Pune,Higher Secondary,58.4,53.0,0,1,0.584,325600.0,0.968,MEDIUM
+53,4.8,437700.0,Grapes,Rajkot,Higher Secondary,71.0,34.3,1,1,0.762,581400.0,0.961,LOW
+28,11.3,115600.0,Sugarcane,Kolar,Graduate,23.1,82.9,2,1,0.988,168400.0,0.921,MEDIUM
+43,6.3,578100.0,Cotton,Rajkot,Higher Secondary,26.4,47.5,0,0,0.523,684200.0,0.591,HIGH
+49,8.6,635200.0,Sugarcane,Nashik,Higher Secondary,73.7,35.0,4,1,0.988,821500.0,0.97,LOW
+23,2.8,632600.0,Sugarcane,Rajkot,Higher Secondary,25.4,26.7,0,0,0.145,665600.0,0.249,MEDIUM
+63,3.0,509800.0,Rice,Kolar,Secondary,25.3,67.0,4,1,0.753,669300.0,0.828,LOW
+66,1.3,162800.0,Sugarcane,Varanasi,Higher Secondary,20.9,66.4,3,0,0.423,181900.0,0.763,MEDIUM
+27,2.8,514600.0,Vegetables,Pune,Secondary,91.7,47.1,3,1,0.954,683100.0,0.997,LOW
+49,4.1,103800.0,Sugarcane,Rajkot,Secondary,75.3,29.7,4,1,0.921,139000.0,0.963,LOW
+49,2.9,102400.0,Vegetables,Pune,Higher Secondary,46.5,51.6,2,1,0.644,131600.0,0.91,LOW
+65,1.8,271200.0,Cotton,Ludhiana,Higher Secondary,42.2,45.2,0,0,0.185,299200.0,0.822,HIGH
+65,2.2,363600.0,Rice,Nashik,Secondary,46.2,69.0,0,0,0.418,431600.0,0.969,HIGH
+41,6.2,521400.0,Sugarcane,Nashik,Secondary,78.1,64.4,3,1,0.986,690200.0,0.997,LOW
+51,3.2,472600.0,Vegetables,Ludhiana,Higher Secondary,69.6,48.7,4,1,0.924,635000.0,0.983,LOW
+32,5.1,339700.0,Vegetables,Ludhiana,Higher Secondary,33.9,39.2,0,0,0.447,380600.0,0.608,MEDIUM
+49,6.7,243200.0,Vegetables,Rajkot,Graduate,33.1,89.2,0,1,0.869,327400.0,0.976,HIGH
+46,8.9,648400.0,Wheat,Ludhiana,Secondary,27.4,54.5,2,1,0.915,893300.0,0.714,MEDIUM
+60,1.3,328700.0,Grapes,Varanasi,Secondary,69.5,69.7,1,1,0.698,418100.0,0.996,LOW
+54,10.2,342800.0,Cotton,Pune,Graduate,77.3,34.1,3,1,0.99,455200.0,0.976,LOW
+22,8.1,181600.0,Sugarcane,Pune,Secondary,39.9,56.6,3,1,0.97,241400.0,0.891,LOW
+48,1.8,535100.0,Wheat,Kolar,Primary,21.6,26.8,1,0,0.1,602100.0,0.196,HIGH
+34,11.0,478500.0,Sugarcane,Ludhiana,Secondary,26.2,57.9,0,1,0.922,624500.0,0.739,HIGH
+62,11.6,213600.0,Sugarcane,Ludhiana,Graduate,92.6,87.7,2,1,0.999,299500.0,1.0,LOW
+24,1.5,136100.0,Rice,Varanasi,Primary,42.2,50.0,2,0,0.544,164300.0,0.864,LOW
+60,4.0,471100.0,Rice,Nashik,Higher Secondary,77.7,27.5,3,1,0.855,604100.0,0.965,LOW
+27,10.2,456500.0,Rice,Nashik,Graduate,66.8,27.0,2,1,0.978,582100.0,0.914,LOW
+29,9.6,243000.0,Wheat,Pune,Graduate,48.6,50.2,1,1,0.957,327000.0,0.917,LOW
+48,3.0,622500.0,Sugarcane,Pune,Higher Secondary,35.4,35.4,0,0,0.203,669700.0,0.577,HIGH
+30,3.2,174600.0,Grapes,Rajkot,Graduate,29.1,26.5,1,0,0.254,205900.0,0.308,MEDIUM
+58,5.1,332100.0,Cotton,Varanasi,Secondary,66.1,74.2,4,1,0.98,431800.0,0.996,LOW
+54,6.5,618400.0,Rice,Kolar,Higher Secondary,78.1,54.8,3,1,0.979,901200.0,0.994,LOW
+63,8.0,325000.0,Rice,Kolar,Graduate,68.3,43.8,2,1,0.953,439600.0,0.974,LOW
+65,5.1,447600.0,Sugarcane,Varanasi,Higher Secondary,59.8,83.5,4,1,0.98,609500.0,0.996,LOW
+45,6.2,312700.0,Sugarcane,Kolar,Higher Secondary,23.1,32.5,2,1,0.591,368100.0,0.287,MEDIUM
+36,9.5,243600.0,Wheat,Nashik,Higher Secondary,92.6,87.1,0,1,0.996,332400.0,1.0,LOW
+53,1.2,641000.0,Wheat,Kolar,Primary,79.9,45.4,0,0,0.493,766700.0,0.991,LOW
+53,3.8,319200.0,Rice,Kolar,Graduate,42.0,82.7,0,1,0.69,411200.0,0.982,MEDIUM
+45,9.1,590700.0,Sugarcane,Varanasi,Primary,93.5,64.2,2,1,0.996,767700.0,0.999,LOW
+62,11.3,218800.0,Grapes,Varanasi,Graduate,65.1,78.7,4,1,0.998,310600.0,0.997,LOW
+33,6.8,209300.0,Cotton,Kolar,Secondary,63.7,89.0,0,1,0.967,283900.0,0.998,MEDIUM
+60,7.0,107400.0,Sugarcane,Ludhiana,Secondary,76.1,43.7,4,1,0.982,147600.0,0.986,LOW
+23,2.1,454900.0,Sugarcane,Varanasi,Secondary,80.9,87.5,2,1,0.964,603400.0,0.999,LOW
+24,6.0,296400.0,Vegetables,Rajkot,Graduate,69.2,50.3,4,1,0.983,384600.0,0.984,LOW
+58,7.0,574000.0,Wheat,Rajkot,Higher Secondary,29.6,50.1,2,1,0.797,736200.0,0.691,MEDIUM
+38,3.6,355000.0,Cotton,Nashik,Higher Secondary,45.4,47.1,2,1,0.697,445000.0,0.873,LOW
+23,4.0,632200.0,Rice,Kolar,Primary,89.6,60.2,3,1,0.981,805500.0,0.998,LOW
+23,5.2,193900.0,Sugarcane,Ludhiana,Primary,36.8,35.0,2,1,0.717,250300.0,0.599,LOW
+49,1.0,576400.0,Rice,Nashik,Secondary,47.9,61.0,2,1,0.554,716800.0,0.955,LOW
+44,4.6,524900.0,Sugarcane,Kolar,Primary,52.4,60.2,1,1,0.799,652600.0,0.967,MEDIUM
+58,3.3,521700.0,Rice,Varanasi,Graduate,53.0,74.5,0,1,0.663,616100.0,0.988,MEDIUM
+53,4.6,563100.0,Cotton,Rajkot,Graduate,66.0,79.2,3,1,0.969,745600.0,0.997,LOW
+54,2.2,516200.0,Wheat,Pune,Primary,90.7,53.6,3,1,0.929,684700.0,0.998,LOW
+22,11.2,440700.0,Cotton,Ludhiana,Primary,38.1,44.7,3,1,0.986,586900.0,0.76,LOW
+40,7.7,163500.0,Vegetables,Pune,Primary,29.1,41.9,1,1,0.752,206000.0,0.554,MEDIUM
+23,8.7,108200.0,Grapes,Rajkot,Primary,34.8,37.7,2,1,0.913,144000.0,0.602,LOW
+65,10.0,605700.0,Wheat,Pune,Secondary,86.5,28.7,0,1,0.952,766100.0,0.984,LOW
+47,6.6,435300.0,Cotton,Varanasi,Secondary,68.4,47.3,4,1,0.979,557100.0,0.979,LOW
+53,1.8,536100.0,Vegetables,Kolar,Primary,41.4,42.6,2,0,0.395,537200.0,0.784,MEDIUM
+27,7.1,359700.0,Grapes,Varanasi,Graduate,81.2,87.8,1,1,0.991,501500.0,1.0,LOW
+53,7.7,155700.0,Vegetables,Pune,Secondary,84.6,61.3,2,1,0.987,209600.0,0.998,LOW
+25,9.5,160100.0,Sugarcane,Varanasi,Graduate,83.5,47.6,2,1,0.993,224100.0,0.994,LOW
+32,5.9,473900.0,Sugarcane,Rajkot,Higher Secondary,88.9,62.7,1,1,0.974,608500.0,0.999,LOW
+38,2.3,331000.0,Rice,Ludhiana,Graduate,38.9,34.0,3,0,0.524,392100.0,0.624,LOW
+59,4.1,202300.0,Wheat,Varanasi,Primary,76.6,53.9,3,1,0.937,270800.0,0.993,LOW
+45,5.0,365300.0,Sugarcane,Rajkot,Higher Secondary,54.5,65.7,0,1,0.787,455600.0,0.981,MEDIUM
+26,8.4,126000.0,Vegetables,Ludhiana,Secondary,83.1,56.8,0,1,0.978,159300.0,0.997,LOW
+55,7.5,415900.0,Wheat,Kolar,Secondary,74.6,51.1,3,1,0.981,595000.0,0.99,LOW
+27,5.0,240600.0,Sugarcane,Pune,Higher Secondary,78.2,89.6,4,1,0.995,341200.0,0.999,LOW
+43,12.3,536600.0,Rice,Kolar,Graduate,69.2,82.2,2,1,0.998,713900.0,0.998,LOW
+32,7.9,263800.0,Cotton,Nashik,Secondary,33.3,65.5,4,1,0.978,360800.0,0.895,LOW
+37,3.6,344900.0,Rice,Rajkot,Primary,60.9,62.0,2,1,0.88,442800.0,0.985,LOW
+54,2.0,96500.0,Grapes,Ludhiana,Higher Secondary,93.9,65.3,3,1,0.954,123900.0,0.999,LOW
+30,2.6,130600.0,Sugarcane,Varanasi,Primary,90.3,38.1,0,1,0.738,176300.0,0.994,LOW
+27,3.7,309800.0,Grapes,Kolar,Higher Secondary,23.2,50.7,0,0,0.327,319600.0,0.578,HIGH
+37,2.7,358800.0,Grapes,Ludhiana,Secondary,32.4,27.6,4,1,0.571,425400.0,0.387,LOW
+50,3.0,426000.0,Vegetables,Rajkot,Graduate,29.9,55.9,0,0,0.29,471000.0,0.772,HIGH
+24,4.1,253300.0,Wheat,Nashik,Higher Secondary,74.4,60.3,3,1,0.967,359900.0,0.995,LOW
+41,2.8,479200.0,Vegetables,Kolar,Higher Secondary,81.3,39.8,4,1,0.934,657300.0,0.988,LOW
+57,11.3,571700.0,Sugarcane,Pune,Primary,36.0,87.7,2,1,0.991,722100.0,0.979,MEDIUM
+40,1.7,526700.0,Grapes,Ludhiana,Secondary,57.9,84.1,0,1,0.698,655400.0,0.996,MEDIUM
+47,6.9,112200.0,Cotton,Pune,Primary,83.1,71.9,1,1,0.98,150800.0,0.999,LOW
+24,5.6,359100.0,Grapes,Ludhiana,Secondary,75.0,59.7,0,1,0.922,470900.0,0.995,LOW
+40,12.3,148800.0,Cotton,Ludhiana,Primary,60.7,81.5,2,1,0.998,205400.0,0.996,LOW
+41,2.1,225500.0,Vegetables,Rajkot,Higher Secondary,64.3,33.5,4,1,0.813,273800.0,0.93,LOW
+53,5.5,642500.0,Vegetables,Rajkot,Primary,58.1,76.4,2,1,0.948,842600.0,0.993,LOW
+28,12.1,169800.0,Wheat,Rajkot,Graduate,42.3,33.1,1,1,0.963,231100.0,0.675,MEDIUM
+62,10.9,369400.0,Grapes,Varanasi,Secondary,62.4,76.6,3,1,0.996,510800.0,0.995,LOW
+54,10.4,436200.0,Rice,Ludhiana,Secondary,71.7,42.9,0,1,0.962,586300.0,0.979,MEDIUM
+61,3.8,483400.0,Vegetables,Kolar,Higher Secondary,85.5,82.0,4,1,0.988,643600.0,0.999,LOW
+60,2.8,403400.0,Vegetables,Pune,Secondary,67.7,86.4,3,1,0.95,535200.0,0.998,LOW
+39,8.6,95500.0,Wheat,Rajkot,Graduate,77.1,34.7,2,1,0.975,131600.0,0.977,LOW
+61,11.7,272800.0,Cotton,Rajkot,Primary,32.0,55.1,4,1,0.989,367700.0,0.792,LOW
+22,7.3,379900.0,Wheat,Pune,Higher Secondary,54.6,88.8,3,1,0.992,492100.0,0.996,LOW
+32,7.5,139200.0,Grapes,Pune,Graduate,20.7,56.4,4,1,0.944,176600.0,0.619,LOW
+49,4.1,286400.0,Sugarcane,Ludhiana,Secondary,38.5,81.1,1,1,0.783,343600.0,0.974,MEDIUM
+46,9.8,108600.0,Sugarcane,Rajkot,Secondary,74.5,63.3,1,1,0.988,154100.0,0.996,LOW
+44,3.0,134000.0,Cotton,Pune,Graduate,94.4,49.4,0,1,0.824,178100.0,0.998,LOW
+52,4.6,312300.0,Vegetables,Varanasi,Primary,27.4,43.6,0,0,0.306,344100.0,0.547,HIGH
+51,5.8,164300.0,Cotton,Varanasi,Primary,50.1,38.2,1,1,0.71,201400.0,0.848,MEDIUM
+63,6.7,407800.0,Vegetables,Rajkot,Higher Secondary,80.0,74.5,4,1,0.994,537900.0,0.999,LOW
+56,3.6,476100.0,Vegetables,Pune,Secondary,35.3,50.1,1,0,0.442,575700.0,0.783,MEDIUM
+28,2.1,538300.0,Sugarcane,Ludhiana,Graduate,61.6,58.2,0,1,0.604,703300.0,0.982,LOW
+37,7.9,202100.0,Cotton,Ludhiana,Primary,75.0,57.0,1,1,0.973,264800.0,0.994,LOW
+47,4.2,183800.0,Wheat,Ludhiana,Higher Secondary,66.2,62.5,1,1,0.859,249500.0,0.991,LOW
+23,7.6,148600.0,Vegetables,Nashik,Secondary,34.1,81.3,4,1,0.988,200200.0,0.963,LOW
+22,2.6,446400.0,Rice,Rajkot,Secondary,46.7,88.7,3,1,0.936,587900.0,0.992,LOW
+33,6.4,485600.0,Rice,Ludhiana,Higher Secondary,78.8,51.5,0,1,0.925,679400.0,0.993,LOW
+26,7.0,107700.0,Wheat,Varanasi,Higher Secondary,61.6,78.8,4,1,0.994,145100.0,0.995,LOW
+58,1.4,614300.0,Rice,Pune,Primary,20.4,74.7,1,0,0.293,686500.0,0.843,HIGH
+53,4.7,119100.0,Grapes,Kolar,Graduate,77.1,62.3,1,1,0.913,158600.0,0.996,LOW
+30,2.4,393100.0,Vegetables,Kolar,Secondary,22.6,87.1,3,1,0.812,472900.0,0.936,LOW
+62,1.5,487100.0,Wheat,Ludhiana,Graduate,75.9,38.0,0,0,0.386,559900.0,0.979,MEDIUM
+56,12.4,577700.0,Cotton,Kolar,Secondary,35.2,32.1,0,1,0.896,742600.0,0.518,HIGH
+40,4.6,489900.0,Vegetables,Kolar,Secondary,91.9,80.5,2,1,0.986,624100.0,1.0,LOW
+37,10.3,539000.0,Wheat,Nashik,Graduate,47.6,53.5,0,1,0.945,703300.0,0.926,MEDIUM
+24,3.8,280100.0,Sugarcane,Varanasi,Higher Secondary,44.5,80.1,3,1,0.94,364900.0,0.983,LOW
+41,8.8,546300.0,Cotton,Varanasi,Primary,31.2,83.1,2,1,0.972,760400.0,0.959,MEDIUM
+45,9.7,134900.0,Sugarcane,Nashik,Secondary,42.9,29.1,2,1,0.92,171200.0,0.626,LOW
+54,7.8,591100.0,Vegetables,Nashik,Higher Secondary,85.7,82.4,1,1,0.99,772600.0,1.0,LOW
+45,6.3,396700.0,Cotton,Kolar,Secondary,94.7,54.1,1,1,0.971,536200.0,0.998,LOW
+32,5.6,547700.0,Rice,Rajkot,Primary,47.6,58.2,0,1,0.769,658700.0,0.945,MEDIUM
+29,4.9,343300.0,Wheat,Pune,Secondary,53.6,65.7,2,1,0.922,442800.0,0.979,LOW
+57,11.7,450400.0,Vegetables,Pune,Primary,74.2,85.2,1,1,0.997,570100.0,0.999,LOW
+59,10.5,384800.0,Grapes,Kolar,Primary,86.5,26.2,3,1,0.991,536000.0,0.981,LOW
+61,12.1,499700.0,Cotton,Pune,Secondary,64.5,56.0,1,1,0.989,665100.0,0.984,MEDIUM
+41,2.3,135700.0,Cotton,Nashik,Secondary,49.4,69.7,1,1,0.673,167500.0,0.977,MEDIUM
+56,9.4,123800.0,Vegetables,Varanasi,Primary,50.9,72.0,2,1,0.982,172000.0,0.983,LOW
+46,11.8,228400.0,Vegetables,Pune,Higher Secondary,72.2,70.0,2,1,0.997,299900.0,0.997,LOW
+56,2.9,179300.0,Sugarcane,Kolar,Graduate,20.2,33.7,4,0,0.452,204900.0,0.255,LOW
+46,1.6,578200.0,Rice,Rajkot,Primary,66.5,44.5,3,1,0.763,702000.0,0.971,LOW
+50,9.5,212800.0,Sugarcane,Kolar,Secondary,46.7,48.3,2,1,0.957,272800.0,0.892,LOW
+39,7.5,636500.0,Sugarcane,Ludhiana,Secondary,79.6,77.3,0,1,0.978,825100.0,0.999,LOW
+67,10.6,278700.0,Rice,Kolar,Higher Secondary,27.0,43.1,3,1,0.944,363900.0,0.531,MEDIUM
+39,2.4,192000.0,Grapes,Nashik,Graduate,64.1,38.7,3,1,0.785,241000.0,0.949,LOW
+23,10.1,532200.0,Sugarcane,Varanasi,Primary,56.1,87.2,2,1,0.996,725400.0,0.996,LOW
+56,3.2,458900.0,Sugarcane,Varanasi,Primary,68.2,25.6,3,1,0.743,557900.0,0.916,LOW
+37,2.7,369000.0,Cotton,Pune,Graduate,24.9,89.9,2,1,0.763,473400.0,0.956,MEDIUM
+62,2.7,401000.0,Rice,Nashik,Primary,63.5,69.0,1,1,0.751,516200.0,0.993,MEDIUM
+57,10.3,492800.0,Wheat,Ludhiana,Graduate,62.1,78.9,4,1,0.998,653300.0,0.996,LOW
+54,8.6,217900.0,Grapes,Nashik,Secondary,62.0,44.2,1,1,0.934,280400.0,0.957,LOW
+25,6.9,647900.0,Grapes,Kolar,Graduate,65.3,25.9,2,1,0.917,858600.0,0.897,LOW
+54,5.0,635900.0,Rice,Nashik,Primary,70.7,73.0,2,1,0.956,842200.0,0.997,LOW
+35,11.1,454200.0,Vegetables,Nashik,Graduate,80.4,79.2,1,1,0.997,617700.0,0.999,LOW
+42,5.4,201700.0,Vegetables,Ludhiana,Higher Secondary,40.2,73.1,0,1,0.768,271700.0,0.962,MEDIUM
+41,10.4,470900.0,Cotton,Kolar,Secondary,81.9,34.3,0,1,0.971,632600.0,0.984,LOW
+29,5.9,130400.0,Cotton,Rajkot,Secondary,57.4,74.0,0,1,0.91,167800.0,0.991,MEDIUM
+28,5.2,107200.0,Rice,Rajkot,Graduate,25.8,75.0,2,1,0.86,134700.0,0.896,MEDIUM
+24,6.2,234300.0,Cotton,Varanasi,Primary,24.4,67.8,3,1,0.922,299900.0,0.825,LOW
+38,4.3,349100.0,Grapes,Pune,Higher Secondary,45.1,74.8,2,1,0.888,432100.0,0.977,LOW
+54,9.5,576200.0,Grapes,Nashik,Secondary,78.9,80.0,3,1,0.997,804200.0,0.999,LOW
+33,6.7,497200.0,Wheat,Varanasi,Secondary,73.1,64.9,1,1,0.967,610000.0,0.996,LOW
+43,3.5,505900.0,Vegetables,Ludhiana,Primary,79.1,30.8,4,1,0.924,681800.0,0.975,LOW
+43,11.3,328300.0,Rice,Rajkot,Primary,58.8,56.7,3,1,0.995,428300.0,0.975,LOW
+67,5.3,283700.0,Sugarcane,Nashik,Higher Secondary,53.0,30.0,0,0,0.446,320800.0,0.805,MEDIUM
+51,7.2,297800.0,Vegetables,Ludhiana,Graduate,31.1,51.5,2,1,0.84,372000.0,0.736,MEDIUM
+59,11.4,643100.0,Sugarcane,Pune,Primary,44.6,51.5,1,1,0.963,906400.0,0.896,MEDIUM
+59,8.1,112500.0,Wheat,Ludhiana,Graduate,52.6,29.3,0,1,0.728,141300.0,0.792,MEDIUM
+66,2.2,575500.0,Wheat,Nashik,Higher Secondary,26.6,47.7,1,0,0.202,638800.0,0.598,HIGH
+29,11.8,414100.0,Cotton,Pune,Graduate,36.5,32.2,4,1,0.988,584200.0,0.547,LOW
+48,8.1,335600.0,Wheat,Ludhiana,Secondary,64.9,77.5,2,1,0.987,454300.0,0.996,LOW
+48,4.7,496100.0,Wheat,Pune,Graduate,75.2,86.6,2,1,0.976,635900.0,0.999,LOW
+55,2.4,362500.0,Sugarcane,Nashik,Higher Secondary,94.9,29.7,4,1,0.922,475500.0,0.993,LOW
+42,10.1,579100.0,Cotton,Nashik,Higher Secondary,90.0,87.1,2,1,0.999,760000.0,1.0,LOW
+51,8.1,594400.0,Wheat,Pune,Higher Secondary,68.2,59.0,3,1,0.986,784600.0,0.99,LOW
+54,7.0,326200.0,Vegetables,Kolar,Graduate,51.6,44.5,1,1,0.834,419800.0,0.906,MEDIUM
+49,11.3,245000.0,Wheat,Varanasi,Secondary,67.7,30.0,0,1,0.954,325200.0,0.933,MEDIUM
+54,10.0,421700.0,Cotton,Ludhiana,Primary,78.9,57.5,4,1,0.997,577600.0,0.996,LOW
+26,2.6,600900.0,Rice,Ludhiana,Secondary,28.9,76.6,3,1,0.816,789200.0,0.925,LOW
+40,4.4,208000.0,Cotton,Kolar,Graduate,50.7,71.0,0,1,0.764,262200.0,0.981,MEDIUM
+25,3.7,438900.0,Sugarcane,Kolar,Graduate,83.0,28.3,0,1,0.714,557500.0,0.978,LOW
+56,9.5,443700.0,Rice,Kolar,Primary,48.8,29.7,4,1,0.969,582000.0,0.74,LOW
+38,1.2,500500.0,Vegetables,Rajkot,Graduate,62.9,51.2,3,1,0.772,668600.0,0.975,LOW
+65,7.5,163700.0,Grapes,Rajkot,Higher Secondary,64.1,44.2,0,1,0.837,207000.0,0.964,MEDIUM
+49,9.7,490900.0,Cotton,Pune,Higher Secondary,33.8,40.1,0,1,0.802,658100.0,0.62,HIGH
+51,11.1,599100.0,Sugarcane,Rajkot,Higher Secondary,47.2,43.3,3,1,0.983,761100.0,0.861,LOW
+50,4.8,190600.0,Vegetables,Nashik,Higher Secondary,45.1,77.2,2,1,0.898,246900.0,0.98,LOW
+67,10.4,223000.0,Rice,Pune,Higher Secondary,22.0,85.4,0,1,0.926,291600.0,0.926,HIGH
+27,2.1,634000.0,Vegetables,Ludhiana,Graduate,21.8,51.3,1,0,0.29,707100.0,0.559,MEDIUM
+56,10.7,191300.0,Cotton,Varanasi,Primary,82.4,83.9,3,1,0.999,266400.0,0.999,LOW
+62,2.3,568500.0,Wheat,Nashik,Primary,40.5,45.9,0,0,0.217,576200.0,0.808,HIGH
+58,5.4,365700.0,Cotton,Ludhiana,Higher Secondary,58.9,56.0,4,1,0.957,467900.0,0.974,LOW
+45,10.1,228400.0,Grapes,Ludhiana,Graduate,42.4,39.7,1,1,0.921,286000.0,0.765,MEDIUM
+50,2.6,577600.0,Cotton,Pune,Secondary,90.6,66.6,0,1,0.851,787800.0,0.999,LOW
+67,3.5,339400.0,Rice,Kolar,Secondary,39.4,88.6,1,1,0.745,432900.0,0.985,MEDIUM
+52,9.3,378300.0,Rice,Kolar,Graduate,52.2,64.2,1,1,0.964,485400.0,0.974,MEDIUM
+56,9.2,291200.0,Cotton,Nashik,Higher Secondary,85.5,48.3,2,1,0.988,385500.0,0.995,LOW
+54,8.3,422100.0,Rice,Kolar,Primary,83.1,67.1,1,1,0.985,592600.0,0.998,LOW
+42,8.9,181600.0,Wheat,Ludhiana,Graduate,34.0,33.0,2,1,0.875,234700.0,0.508,MEDIUM
+53,7.1,309000.0,Vegetables,Kolar,Secondary,80.2,82.8,3,1,0.994,411300.0,0.999,LOW
+44,3.7,632900.0,Cotton,Rajkot,Secondary,54.4,57.7,2,1,0.82,789800.0,0.967,LOW
+54,4.8,234600.0,Wheat,Kolar,Secondary,56.2,54.2,4,1,0.94,299800.0,0.964,LOW
+24,2.9,457800.0,Vegetables,Ludhiana,Higher Secondary,30.0,63.1,0,0,0.428,553400.0,0.846,MEDIUM
+39,11.4,272100.0,Vegetables,Pune,Secondary,26.0,65.6,3,1,0.987,388800.0,0.823,LOW
+46,7.6,523100.0,Wheat,Nashik,Graduate,74.6,29.7,3,1,0.967,674400.0,0.961,LOW
+63,5.5,163300.0,Sugarcane,Varanasi,Graduate,57.2,69.4,4,1,0.97,230200.0,0.988,LOW
+52,6.2,633100.0,Cotton,Kolar,Secondary,52.8,40.7,2,1,0.85,806100.0,0.892,LOW
+24,11.9,344100.0,Vegetables,Ludhiana,Graduate,74.7,71.4,0,1,0.995,473200.0,0.997,LOW
+61,2.6,222200.0,Vegetables,Varanasi,Secondary,77.4,78.5,2,1,0.922,309600.0,0.999,LOW
+67,7.7,131200.0,Rice,Varanasi,Secondary,31.9,77.3,1,1,0.887,171000.0,0.943,HIGH
+45,6.7,185100.0,Vegetables,Rajkot,Primary,65.8,60.9,2,1,0.963,244500.0,0.989,LOW
+53,8.0,381100.0,Wheat,Varanasi,Higher Secondary,30.2,58.8,3,1,0.935,521100.0,0.808,LOW
+43,1.0,278700.0,Vegetables,Pune,Higher Secondary,76.4,34.3,0,0,0.38,300300.0,0.975,LOW
+44,11.0,554200.0,Sugarcane,Ludhiana,Primary,69.3,75.4,2,1,0.996,779300.0,0.997,LOW
+23,11.7,331300.0,Cotton,Ludhiana,Primary,91.7,42.6,0,1,0.993,448800.0,0.996,LOW
+48,7.4,229300.0,Cotton,Kolar,Higher Secondary,25.2,57.3,0,1,0.68,277200.0,0.715,HIGH
+63,9.0,435600.0,Vegetables,Kolar,Secondary,24.3,43.5,1,1,0.759,538200.0,0.481,HIGH
+23,11.6,485800.0,Grapes,Kolar,Secondary,41.2,33.7,1,1,0.958,615100.0,0.664,MEDIUM
+47,9.1,183500.0,Grapes,Pune,Higher Secondary,39.6,65.9,3,1,0.979,241400.0,0.937,LOW
+38,2.6,183900.0,Wheat,Varanasi,Secondary,38.5,28.5,4,1,0.624,221700.0,0.527,LOW
+61,7.5,110500.0,Grapes,Varanasi,Primary,88.0,73.7,0,1,0.976,142400.0,0.999,LOW
+54,7.9,502400.0,Wheat,Rajkot,Secondary,38.7,45.6,4,1,0.952,668700.0,0.78,LOW
+30,5.8,461700.0,Rice,Pune,Secondary,40.4,25.0,3,1,0.796,601200.0,0.508,LOW
+64,9.4,355800.0,Wheat,Kolar,Graduate,77.0,58.2,0,1,0.968,472600.0,0.995,MEDIUM
+60,11.7,562700.0,Grapes,Nashik,Graduate,53.7,28.0,0,1,0.917,762000.0,0.793,MEDIUM
+50,11.6,541200.0,Vegetables,Rajkot,Graduate,78.3,43.0,4,1,0.998,708300.0,0.988,LOW
+63,6.1,417800.0,Rice,Nashik,Secondary,24.9,71.0,2,1,0.814,557800.0,0.859,MEDIUM
+47,2.1,576200.0,Grapes,Varanasi,Higher Secondary,56.6,29.1,1,0,0.358,652000.0,0.84,LOW
+56,12.3,205300.0,Wheat,Rajkot,Primary,22.5,79.6,2,1,0.986,292000.0,0.899,MEDIUM
+46,10.6,152700.0,Sugarcane,Rajkot,Secondary,24.7,25.2,4,1,0.949,221800.0,0.221,LOW
+45,2.3,241100.0,Cotton,Ludhiana,Higher Secondary,88.0,41.0,1,1,0.769,300300.0,0.994,LOW
+34,11.6,122000.0,Grapes,Varanasi,Secondary,30.4,73.2,2,1,0.988,161600.0,0.918,MEDIUM
+28,11.0,387500.0,Wheat,Varanasi,Primary,59.9,45.6,1,1,0.982,515800.0,0.954,LOW
+57,6.9,614500.0,Rice,Pune,Secondary,50.8,31.6,0,1,0.633,768800.0,0.792,MEDIUM
+66,7.7,112000.0,Grapes,Rajkot,Primary,46.1,48.4,2,1,0.894,154500.0,0.888,MEDIUM
+41,5.5,158400.0,Grapes,Varanasi,Secondary,87.5,42.6,1,1,0.929,204800.0,0.994,LOW
+22,1.4,343200.0,Cotton,Rajkot,Primary,21.6,79.8,1,0,0.472,406400.0,0.893,MEDIUM
+29,4.7,613000.0,Wheat,Pune,Secondary,69.8,45.4,1,1,0.861,793600.0,0.979,LOW
+67,10.2,267000.0,Sugarcane,Pune,Primary,92.3,76.3,2,1,0.997,368500.0,1.0,LOW
+37,0.9,374100.0,Rice,Ludhiana,Graduate,62.0,83.0,3,1,0.899,520100.0,0.997,LOW
+35,4.7,113300.0,Wheat,Rajkot,Secondary,90.3,53.2,2,1,0.965,150200.0,0.998,LOW
+33,5.5,173100.0,Rice,Varanasi,Secondary,23.9,84.1,4,1,0.957,216600.0,0.931,LOW
+44,7.1,642500.0,Grapes,Varanasi,Higher Secondary,51.4,49.5,2,1,0.922,873700.0,0.93,LOW
+36,11.6,630500.0,Cotton,Rajkot,Higher Secondary,39.5,87.7,1,1,0.991,823000.0,0.984,MEDIUM
+49,4.9,92800.0,Cotton,Rajkot,Primary,74.8,30.8,0,1,0.689,114500.0,0.964,LOW
+55,4.9,623000.0,Vegetables,Rajkot,Secondary,93.6,69.7,2,1,0.979,860900.0,0.999,LOW
+23,9.4,447900.0,Sugarcane,Kolar,Primary,39.2,57.1,2,1,0.97,606600.0,0.888,LOW
+53,6.1,576000.0,Cotton,Varanasi,Graduate,69.1,50.2,1,1,0.897,753900.0,0.984,LOW
+44,3.4,344700.0,Grapes,Pune,Higher Secondary,34.9,66.1,0,0,0.477,392400.0,0.91,HIGH
+43,6.1,378700.0,Sugarcane,Varanasi,Primary,62.4,70.8,0,1,0.906,443900.0,0.993,MEDIUM
+46,2.4,363800.0,Wheat,Kolar,Primary,54.8,25.3,4,1,0.7,465600.0,0.778,LOW
+43,2.9,463400.0,Cotton,Rajkot,Higher Secondary,92.9,35.9,2,1,0.879,600200.0,0.994,LOW
+43,6.6,168200.0,Sugarcane,Ludhiana,Secondary,65.6,71.3,0,1,0.932,235800.0,0.995,MEDIUM
+63,5.7,106800.0,Grapes,Rajkot,Primary,46.2,68.3,0,1,0.745,136800.0,0.968,HIGH
+27,11.5,262400.0,Vegetables,Rajkot,Higher Secondary,28.6,87.8,3,1,0.996,346700.0,0.962,LOW
+36,5.0,484600.0,Rice,Kolar,Secondary,31.3,74.5,3,1,0.91,664900.0,0.929,LOW
+64,7.6,203000.0,Rice,Varanasi,Graduate,36.9,86.8,0,1,0.89,277900.0,0.979,HIGH
+58,8.2,467100.0,Grapes,Rajkot,Higher Secondary,38.8,70.7,4,1,0.981,622300.0,0.95,LOW
+54,1.0,633200.0,Grapes,Varanasi,Primary,83.8,44.4,0,0,0.499,781600.0,0.993,LOW
+29,8.6,142600.0,Rice,Nashik,Graduate,62.1,31.8,1,1,0.931,185100.0,0.908,LOW
+65,2.9,466700.0,Vegetables,Pune,Secondary,59.3,75.8,2,1,0.847,608800.0,0.993,LOW
+65,12.0,338500.0,Sugarcane,Varanasi,Secondary,28.6,66.9,4,1,0.992,465700.0,0.863,LOW
+26,2.5,576200.0,Rice,Ludhiana,Higher Secondary,84.5,28.1,1,1,0.726,745200.0,0.98,LOW
+60,5.7,189200.0,Grapes,Pune,Higher Secondary,74.2,48.4,4,1,0.972,259400.0,0.988,LOW
+25,1.8,477900.0,Cotton,Ludhiana,Higher Secondary,25.1,87.2,1,1,0.599,570100.0,0.948,MEDIUM
+27,12.5,559300.0,Wheat,Rajkot,Secondary,73.1,57.5,2,1,0.998,785200.0,0.993,LOW
+66,6.7,619000.0,Vegetables,Pune,Graduate,60.8,53.1,2,1,0.923,815100.0,0.974,LOW
+53,7.8,472600.0,Vegetables,Varanasi,Secondary,26.1,54.8,3,1,0.908,609300.0,0.696,MEDIUM
+51,1.6,368400.0,Cotton,Pune,Primary,54.4,38.6,1,0,0.355,403900.0,0.892,MEDIUM
+56,9.6,436000.0,Cotton,Rajkot,Secondary,56.4,49.0,3,1,0.981,628100.0,0.951,LOW
+61,3.3,576600.0,Grapes,Kolar,Primary,32.4,49.0,1,0,0.358,627500.0,0.724,MEDIUM
+37,11.3,409500.0,Rice,Ludhiana,Graduate,90.9,28.4,3,1,0.996,578700.0,0.989,LOW
+34,3.2,107000.0,Sugarcane,Rajkot,Higher Secondary,83.7,74.9,2,1,0.962,137000.0,0.999,LOW
+63,3.0,611300.0,Vegetables,Kolar,Higher Secondary,70.2,52.1,4,1,0.916,822200.0,0.987,LOW
+51,1.2,476100.0,Vegetables,Pune,Secondary,54.7,78.4,3,1,0.838,622900.0,0.992,LOW
+40,6.3,468800.0,Cotton,Pune,Higher Secondary,50.9,80.3,1,1,0.941,661200.0,0.99,MEDIUM
+38,7.4,210800.0,Rice,Rajkot,Graduate,68.8,38.8,1,1,0.924,272100.0,0.965,LOW
+40,1.6,459000.0,Vegetables,Varanasi,Higher Secondary,60.9,67.7,2,1,0.793,565100.0,0.99,LOW
+49,9.9,310600.0,Sugarcane,Pune,Secondary,24.7,55.7,1,1,0.897,406300.0,0.684,MEDIUM
+47,6.1,454700.0,Cotton,Varanasi,Graduate,58.4,82.2,0,1,0.92,639000.0,0.995,MEDIUM
+58,6.9,149700.0,Sugarcane,Varanasi,Primary,80.5,39.0,4,1,0.982,194500.0,0.987,LOW
+47,6.0,458400.0,Rice,Varanasi,Secondary,54.4,69.1,3,1,0.964,553700.0,0.984,LOW
+44,5.5,649700.0,Vegetables,Nashik,Primary,23.9,64.5,4,1,0.905,857400.0,0.784,LOW
+30,7.3,117000.0,Wheat,Kolar,Graduate,79.0,44.2,2,1,0.975,162500.0,0.989,LOW
+33,2.6,637200.0,Vegetables,Kolar,Secondary,35.1,33.9,3,0,0.534,724000.0,0.546,LOW
+22,2.9,317900.0,Rice,Pune,Secondary,39.4,67.4,3,1,0.854,426400.0,0.941,LOW
+22,10.9,577600.0,Vegetables,Pune,Graduate,32.4,73.0,0,1,0.967,743200.0,0.929,MEDIUM
+55,11.9,528100.0,Vegetables,Varanasi,Higher Secondary,44.8,45.5,2,1,0.979,705100.0,0.854,MEDIUM
+53,5.2,407500.0,Grapes,Nashik,Secondary,76.8,66.9,1,1,0.937,556500.0,0.997,LOW
+46,4.0,503500.0,Vegetables,Varanasi,Secondary,59.0,50.7,0,1,0.633,585100.0,0.964,MEDIUM
+61,8.3,582000.0,Vegetables,Nashik,Primary,35.4,71.4,0,1,0.861,762600.0,0.938,HIGH
+66,5.6,316300.0,Sugarcane,Varanasi,Higher Secondary,85.8,37.9,4,1,0.971,443000.0,0.991,LOW
+22,1.1,273100.0,Wheat,Ludhiana,Primary,86.0,82.9,4,1,0.981,373400.0,1.0,LOW
+37,2.6,463900.0,Sugarcane,Ludhiana,Primary,85.3,43.7,4,1,0.949,601300.0,0.993,LOW
+60,9.2,542400.0,Sugarcane,Rajkot,Higher Secondary,37.9,48.9,0,1,0.819,739000.0,0.805,HIGH
+26,8.5,516900.0,Cotton,Varanasi,Higher Secondary,53.8,28.8,1,1,0.898,696300.0,0.803,LOW
+43,1.1,536800.0,Grapes,Pune,Graduate,93.9,32.2,3,1,0.843,645200.0,0.993,LOW
+50,3.4,333900.0,Sugarcane,Kolar,Higher Secondary,77.9,58.5,4,1,0.964,460900.0,0.995,LOW
+24,3.5,548000.0,Rice,Rajkot,Secondary,22.0,42.4,1,0,0.355,600500.0,0.416,MEDIUM
+33,8.7,157300.0,Rice,Pune,Higher Secondary,24.9,79.3,2,1,0.963,211900.0,0.914,MEDIUM
+47,1.0,394900.0,Vegetables,Ludhiana,Graduate,54.8,26.0,4,1,0.574,494100.0,0.786,LOW
+37,2.0,93200.0,Cotton,Varanasi,Graduate,88.2,49.6,3,1,0.925,120800.0,0.997,LOW
+58,10.2,271800.0,Grapes,Rajkot,Graduate,60.4,46.9,2,1,0.977,342400.0,0.959,LOW
+43,2.9,295200.0,Grapes,Varanasi,Higher Secondary,57.3,26.3,2,1,0.557,374900.0,0.822,LOW
+50,8.4,311900.0,Vegetables,Ludhiana,Higher Secondary,27.9,33.1,3,1,0.868,424800.0,0.385,LOW
+35,3.6,479500.0,Rice,Rajkot,Primary,69.3,51.9,4,1,0.953,637300.0,0.986,LOW
+49,2.0,307600.0,Wheat,Ludhiana,Primary,81.7,57.0,0,1,0.696,395600.0,0.996,LOW
+26,3.6,341300.0,Cotton,Nashik,Secondary,48.5,51.3,3,1,0.856,437300.0,0.921,LOW
+51,9.3,223000.0,Vegetables,Ludhiana,Primary,78.2,59.5,3,1,0.994,301700.0,0.996,LOW
+67,10.8,299000.0,Cotton,Varanasi,Secondary,92.3,63.7,3,1,0.998,401300.0,0.999,LOW
+26,10.5,217300.0,Rice,Kolar,Graduate,35.3,25.6,2,1,0.932,284600.0,0.413,LOW
+33,5.4,131000.0,Rice,Ludhiana,Primary,59.2,55.2,1,1,0.877,173600.0,0.974,LOW
+37,8.6,427900.0,Wheat,Pune,Higher Secondary,41.5,87.6,0,1,0.957,545400.0,0.987,MEDIUM
+47,3.2,464200.0,Wheat,Kolar,Primary,79.5,58.7,4,1,0.965,615100.0,0.996,LOW
+47,4.2,436900.0,Grapes,Nashik,Secondary,63.3,69.0,4,1,0.968,591900.0,0.992,LOW
+42,11.3,349600.0,Cotton,Rajkot,Primary,67.6,45.3,1,1,0.985,502200.0,0.975,LOW
+60,1.0,302700.0,Cotton,Rajkot,Graduate,79.8,75.3,3,1,0.911,381600.0,0.999,LOW
+57,1.8,573500.0,Rice,Kolar,Higher Secondary,49.7,75.2,0,0,0.496,688000.0,0.985,MEDIUM
+54,3.2,380700.0,Grapes,Rajkot,Secondary,88.6,58.9,4,1,0.973,522300.0,0.998,LOW
+51,1.1,358300.0,Vegetables,Ludhiana,Higher Secondary,60.0,88.4,4,1,0.935,442000.0,0.997,LOW
+58,2.9,104400.0,Cotton,Kolar,Higher Secondary,31.8,33.2,3,0,0.431,122300.0,0.466,LOW
+44,7.6,281100.0,Grapes,Varanasi,Secondary,72.2,26.1,1,1,0.899,381900.0,0.94,LOW
+31,5.7,302900.0,Grapes,Ludhiana,Higher Secondary,79.5,75.1,0,1,0.958,413400.0,0.999,LOW
+26,11.2,313300.0,Rice,Ludhiana,Higher Secondary,43.8,77.5,1,1,0.99,420500.0,0.978,LOW
+57,10.4,414900.0,Grapes,Ludhiana,Primary,84.3,32.8,1,1,0.979,563900.0,0.985,LOW
+55,4.8,388800.0,Wheat,Varanasi,Higher Secondary,88.0,42.3,0,1,0.831,505200.0,0.994,LOW
+52,3.8,430400.0,Wheat,Nashik,Higher Secondary,40.8,26.1,0,0,0.229,430400.0,0.535,HIGH
+31,5.2,518300.0,Sugarcane,Pune,Higher Secondary,93.8,44.1,4,1,0.988,702500.0,0.997,LOW
+40,7.7,545300.0,Rice,Rajkot,Higher Secondary,30.6,75.3,4,1,0.979,722100.0,0.929,LOW
+53,3.9,492100.0,Vegetables,Kolar,Secondary,35.2,58.7,0,0,0.432,549200.0,0.864,HIGH
+22,8.1,625100.0,Sugarcane,Nashik,Graduate,33.8,47.6,2,1,0.919,903800.0,0.729,LOW
+26,5.6,100200.0,Wheat,Kolar,Primary,87.0,49.2,4,1,0.99,141200.0,0.996,LOW
+66,7.3,199600.0,Sugarcane,Rajkot,Higher Secondary,69.1,25.1,2,1,0.888,250200.0,0.919,LOW
+25,5.9,94200.0,Rice,Varanasi,Higher Secondary,31.4,44.5,0,1,0.574,114800.0,0.642,MEDIUM
+37,4.2,452600.0,Rice,Ludhiana,Secondary,53.0,67.0,4,1,0.956,637100.0,0.98,LOW
+45,11.9,592900.0,Grapes,Ludhiana,Graduate,66.1,88.3,1,1,0.997,755400.0,0.998,LOW
+37,9.7,226400.0,Cotton,Varanasi,Higher Secondary,26.3,80.1,0,1,0.936,301400.0,0.926,HIGH
+23,2.4,609100.0,Grapes,Nashik,Secondary,86.2,26.5,3,1,0.88,800400.0,0.981,LOW
+49,11.0,123700.0,Rice,Nashik,Primary,80.3,83.4,2,1,0.998,159000.0,0.999,LOW
+53,6.5,613300.0,Wheat,Kolar,Primary,57.9,75.9,0,1,0.907,819600.0,0.992,MEDIUM
+48,11.3,286900.0,Vegetables,Varanasi,Higher Secondary,92.5,75.7,0,1,0.996,403000.0,1.0,LOW
+41,10.2,146800.0,Wheat,Nashik,Higher Secondary,51.3,54.8,4,1,0.993,208900.0,0.949,LOW
+45,5.8,362100.0,Grapes,Varanasi,Graduate,93.8,50.9,4,1,0.991,483200.0,0.998,LOW
+33,1.1,233800.0,Vegetables,Rajkot,Graduate,70.1,44.7,4,1,0.86,333400.0,0.979,LOW
+56,3.9,249500.0,Rice,Ludhiana,Higher Secondary,67.6,29.3,3,1,0.81,294600.0,0.93,LOW
+54,7.1,262100.0,Wheat,Ludhiana,Secondary,32.4,39.8,4,1,0.902,349500.0,0.587,LOW
+54,8.2,539700.0,Rice,Ludhiana,Graduate,86.1,41.0,0,1,0.945,680100.0,0.993,LOW
+64,3.8,391900.0,Vegetables,Varanasi,Higher Secondary,52.1,56.5,4,1,0.893,516200.0,0.957,LOW
+58,2.4,264300.0,Vegetables,Varanasi,Graduate,32.2,73.6,1,0,0.489,302600.0,0.93,MEDIUM
+33,10.6,431800.0,Wheat,Kolar,Higher Secondary,20.9,55.8,4,1,0.983,591200.0,0.613,LOW
+24,12.3,491000.0,Rice,Ludhiana,Primary,62.0,28.8,3,1,0.994,658600.0,0.89,LOW
+22,7.0,242700.0,Sugarcane,Kolar,Higher Secondary,59.6,87.3,1,1,0.98,316000.0,0.997,LOW
+54,2.8,321600.0,Rice,Ludhiana,Primary,74.0,86.3,0,1,0.857,405800.0,0.999,MEDIUM
+61,4.0,158300.0,Vegetables,Kolar,Graduate,86.8,76.0,0,1,0.91,224000.0,0.999,LOW
+31,1.0,191400.0,Rice,Kolar,Higher Secondary,26.0,89.4,2,1,0.647,239000.0,0.958,MEDIUM
+64,11.5,471400.0,Grapes,Rajkot,Graduate,74.9,60.4,1,1,0.991,594900.0,0.995,LOW
+65,2.2,191600.0,Sugarcane,Kolar,Primary,34.1,87.6,2,1,0.697,243600.0,0.975,MEDIUM
+50,7.5,384100.0,Cotton,Varanasi,Higher Secondary,84.4,29.9,1,1,0.935,506100.0,0.982,LOW
+34,4.0,487100.0,Grapes,Kolar,Graduate,81.4,48.8,1,1,0.886,638300.0,0.994,LOW
+33,7.3,149900.0,Cotton,Ludhiana,Primary,60.6,39.6,3,1,0.962,206500.0,0.936,LOW
+52,8.4,407700.0,Wheat,Kolar,Graduate,73.3,37.7,2,1,0.965,569600.0,0.974,LOW
+67,10.5,233700.0,Cotton,Nashik,Secondary,43.6,34.2,3,1,0.958,302100.0,0.714,LOW
+23,3.2,629200.0,Rice,Pune,Primary,55.3,65.5,1,1,0.808,806300.0,0.982,LOW
+56,0.9,360800.0,Cotton,Ludhiana,Primary,81.6,75.8,0,1,0.718,441700.0,0.999,LOW
+44,2.4,541400.0,Vegetables,Nashik,Primary,54.4,62.6,1,1,0.661,682800.0,0.976,LOW
+38,11.3,398100.0,Grapes,Ludhiana,Higher Secondary,46.8,34.6,3,1,0.983,530400.0,0.77,LOW
+47,11.0,114300.0,Grapes,Varanasi,Higher Secondary,57.1,77.7,2,1,0.995,154300.0,0.993,LOW
+29,7.8,444600.0,Cotton,Pune,Higher Secondary,82.1,66.3,2,1,0.992,592900.0,0.998,LOW
+50,7.8,622800.0,Grapes,Pune,Secondary,45.1,50.2,3,1,0.949,826400.0,0.891,LOW
+47,8.6,426900.0,Vegetables,Varanasi,Secondary,33.0,68.8,2,1,0.951,605400.0,0.912,MEDIUM
+31,2.9,548700.0,Grapes,Pune,Primary,73.4,41.9,4,1,0.931,793000.0,0.98,LOW
+47,11.5,585200.0,Cotton,Varanasi,Secondary,81.9,47.4,0,1,0.987,798400.0,0.993,LOW
+55,5.7,217700.0,Sugarcane,Nashik,Graduate,27.5,84.6,0,1,0.734,272600.0,0.949,HIGH
+62,5.3,208700.0,Sugarcane,Rajkot,Primary,38.0,43.9,0,0,0.437,224000.0,0.749,HIGH
+28,6.9,432100.0,Wheat,Ludhiana,Primary,30.6,55.5,2,1,0.881,549000.0,0.777,LOW
+25,1.3,320200.0,Grapes,Varanasi,Graduate,46.1,82.9,2,1,0.801,407900.0,0.987,LOW
+66,2.7,560300.0,Cotton,Ludhiana,Primary,53.8,71.0,1,1,0.674,672500.0,0.985,MEDIUM
+32,9.4,594000.0,Grapes,Nashik,Secondary,76.2,29.0,1,1,0.966,776700.0,0.964,LOW
+50,1.8,287900.0,Rice,Rajkot,Higher Secondary,68.8,34.6,0,0,0.362,347000.0,0.954,MEDIUM
+57,7.9,222600.0,Vegetables,Nashik,Graduate,66.6,25.5,4,1,0.966,298200.0,0.905,LOW
+46,3.7,527100.0,Grapes,Pune,Secondary,46.4,66.0,1,1,0.722,663500.0,0.963,MEDIUM
+42,5.4,243900.0,Grapes,Ludhiana,Graduate,83.1,54.1,1,1,0.94,315900.0,0.996,LOW
+57,4.2,550700.0,Sugarcane,Rajkot,Graduate,55.3,33.7,2,1,0.672,712600.0,0.865,LOW
+31,5.0,327300.0,Vegetables,Pune,Primary,93.4,87.3,4,1,0.997,438000.0,1.0,LOW
+58,9.2,463800.0,Cotton,Rajkot,Primary,67.6,59.4,0,1,0.957,607000.0,0.99,MEDIUM
+30,4.3,143500.0,Grapes,Pune,Secondary,29.5,40.7,1,0,0.469,155700.0,0.543,MEDIUM
+45,7.4,439400.0,Sugarcane,Nashik,Graduate,70.7,57.5,4,1,0.99,590400.0,0.991,LOW
+56,6.4,343000.0,Wheat,Varanasi,Primary,44.4,69.2,4,1,0.968,449800.0,0.965,LOW
+56,8.6,418500.0,Vegetables,Ludhiana,Primary,71.5,30.0,0,1,0.882,582900.0,0.951,MEDIUM
+57,11.8,184100.0,Sugarcane,Kolar,Graduate,25.2,42.9,4,1,0.98,264200.0,0.49,LOW
+39,9.4,502600.0,Sugarcane,Kolar,Secondary,33.1,77.5,4,1,0.991,645900.0,0.949,LOW
+60,3.3,573200.0,Sugarcane,Nashik,Secondary,84.2,54.9,4,1,0.961,733900.0,0.997,LOW
+53,1.2,211400.0,Grapes,Ludhiana,Graduate,37.0,60.5,1,0,0.328,232700.0,0.893,MEDIUM
+45,3.9,143600.0,Grapes,Ludhiana,Secondary,82.8,53.1,0,1,0.826,179200.0,0.996,LOW
+44,7.8,103200.0,Wheat,Nashik,Primary,40.9,27.9,4,1,0.929,137900.0,0.567,LOW
+53,1.4,449500.0,Rice,Ludhiana,Graduate,68.2,35.8,4,1,0.777,564300.0,0.956,LOW
+58,6.6,430000.0,Rice,Varanasi,Primary,72.1,54.0,1,1,0.927,575600.0,0.99,LOW
+33,7.8,396200.0,Rice,Nashik,Higher Secondary,58.4,38.6,0,1,0.86,535500.0,0.92,MEDIUM
+34,4.7,219900.0,Vegetables,Varanasi,Higher Secondary,42.9,28.2,2,1,0.639,257400.0,0.612,LOW
+44,9.8,308900.0,Vegetables,Ludhiana,Secondary,35.9,79.8,1,1,0.97,429200.0,0.965,MEDIUM
+46,2.0,422900.0,Wheat,Nashik,Higher Secondary,22.5,88.8,0,0,0.406,467500.0,0.942,HIGH
+56,1.7,368200.0,Vegetables,Ludhiana,Primary,42.8,76.6,4,1,0.85,517300.0,0.975,LOW
+62,9.3,643200.0,Rice,Nashik,Higher Secondary,69.0,80.5,0,1,0.98,915800.0,0.998,MEDIUM
+51,6.6,166400.0,Rice,Ludhiana,Primary,90.4,40.7,0,1,0.918,218900.0,0.995,LOW
+38,8.9,479300.0,Sugarcane,Varanasi,Secondary,85.3,87.4,0,1,0.993,622800.0,1.0,LOW
+41,5.9,316400.0,Vegetables,Varanasi,Secondary,77.5,37.8,2,1,0.935,401700.0,0.982,LOW
+46,3.7,329800.0,Grapes,Ludhiana,Primary,79.1,86.8,0,1,0.924,450800.0,0.999,LOW
+43,10.4,491900.0,Grapes,Nashik,Higher Secondary,69.9,89.7,2,1,0.997,662900.0,0.999,LOW
+34,10.2,477800.0,Sugarcane,Kolar,Secondary,39.5,71.3,4,1,0.994,666200.0,0.955,LOW
+40,8.9,645100.0,Sugarcane,Varanasi,Graduate,88.0,88.8,2,1,0.998,941500.0,1.0,LOW
+57,4.0,161900.0,Sugarcane,Varanasi,Secondary,70.3,62.0,4,1,0.962,210200.0,0.993,LOW
+33,7.7,148300.0,Grapes,Pune,Higher Secondary,62.0,41.9,4,1,0.983,190200.0,0.951,LOW
+62,5.0,495600.0,Rice,Kolar,Graduate,28.3,53.4,2,1,0.639,611200.0,0.715,MEDIUM
+40,1.9,413900.0,Sugarcane,Ludhiana,Higher Secondary,53.5,63.6,1,1,0.629,528600.0,0.976,LOW
+33,11.5,243500.0,Wheat,Nashik,Primary,54.5,29.8,3,1,0.987,316200.0,0.822,LOW
+30,2.4,134500.0,Sugarcane,Pune,Graduate,84.8,65.5,0,1,0.845,174500.0,0.998,LOW
+28,11.9,138000.0,Cotton,Ludhiana,Higher Secondary,61.0,88.8,3,1,0.999,195700.0,0.998,LOW
+49,6.0,590700.0,Sugarcane,Rajkot,Graduate,48.5,37.4,0,1,0.602,666900.0,0.823,MEDIUM
+35,3.0,197400.0,Grapes,Varanasi,Higher Secondary,93.3,76.5,0,1,0.93,264000.0,1.0,LOW
+52,7.1,271100.0,Vegetables,Rajkot,Graduate,28.3,84.0,4,1,0.974,356200.0,0.951,LOW
+40,11.0,216900.0,Sugarcane,Varanasi,Higher Secondary,51.7,86.3,0,1,0.988,293200.0,0.994,MEDIUM
+37,9.4,288800.0,Vegetables,Varanasi,Primary,23.2,87.4,0,1,0.937,393700.0,0.94,HIGH
+26,10.2,128900.0,Cotton,Rajkot,Graduate,75.5,58.9,2,1,0.995,175200.0,0.995,LOW
+56,8.5,380700.0,Wheat,Rajkot,Graduate,88.9,88.5,3,1,0.998,494400.0,1.0,LOW
+33,8.9,127900.0,Vegetables,Ludhiana,Graduate,41.0,74.2,2,1,0.978,168500.0,0.967,LOW
+46,10.7,538200.0,Rice,Pune,Graduate,84.4,35.5,0,1,0.976,760500.0,0.988,LOW
+42,3.7,220900.0,Sugarcane,Pune,Primary,41.9,56.0,4,1,0.879,292500.0,0.902,LOW
+57,6.5,392400.0,Cotton,Rajkot,Graduate,88.3,71.7,2,1,0.986,544400.0,0.999,LOW
+44,3.4,582800.0,Cotton,Ludhiana,Secondary,76.5,41.1,2,1,0.845,762500.0,0.984,LOW
+37,12.4,454500.0,Vegetables,Pune,Primary,80.4,66.6,1,1,0.997,631500.0,0.998,LOW
+60,11.8,388500.0,Wheat,Ludhiana,Secondary,21.4,68.3,0,1,0.929,507100.0,0.792,HIGH
+66,1.3,271600.0,Grapes,Ludhiana,Graduate,92.2,35.6,4,1,0.877,344500.0,0.994,LOW
+63,9.1,276500.0,Sugarcane,Varanasi,Higher Secondary,74.5,61.7,2,1,0.987,382600.0,0.995,LOW
+60,11.6,464900.0,Cotton,Pune,Secondary,42.9,75.2,2,1,0.99,652200.0,0.973,MEDIUM
+35,2.9,646700.0,Wheat,Pune,Graduate,82.2,57.4,4,1,0.969,836400.0,0.997,LOW
+52,7.4,460600.0,Rice,Varanasi,Secondary,41.1,25.8,0,1,0.557,537100.0,0.536,HIGH
+26,11.5,402400.0,Cotton,Rajkot,Graduate,85.5,25.6,1,1,0.989,538400.0,0.979,LOW
+56,1.2,499200.0,Wheat,Varanasi,Graduate,28.4,48.2,2,0,0.262,585400.0,0.641,MEDIUM
+44,9.0,350500.0,Grapes,Pune,Graduate,72.8,85.2,1,1,0.992,482100.0,0.999,LOW
+50,4.3,123700.0,Grapes,Pune,Higher Secondary,60.6,39.9,3,1,0.857,152600.0,0.938,LOW
+64,11.6,404900.0,Cotton,Rajkot,Secondary,27.2,66.2,0,1,0.93,534800.0,0.843,HIGH
+32,12.2,626300.0,Cotton,Varanasi,Primary,38.1,39.4,3,1,0.987,834900.0,0.69,LOW
+39,11.8,188200.0,Vegetables,Nashik,Primary,20.9,45.9,3,1,0.973,241200.0,0.451,LOW
+33,6.3,476400.0,Sugarcane,Nashik,Primary,55.2,80.1,3,1,0.983,637800.0,0.993,LOW
+30,10.9,202500.0,Wheat,Rajkot,Primary,42.6,72.4,0,1,0.975,268600.0,0.967,MEDIUM
+31,10.7,390100.0,Cotton,Varanasi,Graduate,64.9,31.2,0,1,0.953,513100.0,0.923,LOW
+65,4.5,144100.0,Sugarcane,Varanasi,Secondary,42.3,52.9,4,1,0.866,184900.0,0.886,LOW
+38,10.5,342200.0,Vegetables,Ludhiana,Secondary,42.5,26.9,1,1,0.906,475900.0,0.583,MEDIUM
+59,1.2,513500.0,Sugarcane,Pune,Higher Secondary,75.7,56.3,1,1,0.644,619900.0,0.994,LOW
+28,7.8,284600.0,Cotton,Kolar,Secondary,23.6,68.1,4,1,0.971,382100.0,0.819,LOW
+67,3.5,462400.0,Grapes,Rajkot,Secondary,87.7,32.7,4,1,0.927,611100.0,0.989,LOW
+34,2.2,535500.0,Wheat,Kolar,Secondary,83.9,43.8,3,1,0.905,691700.0,0.993,LOW
+61,1.7,609200.0,Wheat,Kolar,Higher Secondary,70.1,50.9,4,1,0.864,795900.0,0.986,LOW
+63,8.9,221400.0,Grapes,Rajkot,Primary,64.5,84.8,2,1,0.991,298900.0,0.998,LOW
+30,4.8,313600.0,Cotton,Varanasi,Secondary,86.9,89.6,1,1,0.983,422800.0,1.0,LOW
+48,9.3,175400.0,Wheat,Rajkot,Higher Secondary,33.9,27.9,4,1,0.944,225800.0,0.422,LOW
